@@ -75,11 +75,7 @@ export const SelectionProvider = ({
     selection
   };
 
-  return (
-    <SelectionContext.Provider value={value}>
-      {children}
-    </SelectionContext.Provider>
-  );
+  return <SelectionContext value={value}>{children}</SelectionContext>;
 };
 
 export const useSelection = () => {
