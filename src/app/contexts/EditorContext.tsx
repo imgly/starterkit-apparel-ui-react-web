@@ -149,9 +149,7 @@ export const EditorProvider = ({ children }: { children: React.ReactNode }) => {
     currentStep,
     setCurrentStep
   };
-  return (
-    <EditorContext.Provider value={value}>{children}</EditorContext.Provider>
-  );
+  return <EditorContext value={value}>{children}</EditorContext>;
 };
 
 export const useEditor = () => {
